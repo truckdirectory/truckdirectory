@@ -1,4 +1,4 @@
-<p align="center"><img src="https://truckrepairdirectory.com/img/trd-cover.png" alt="Truck Repair Directory" width="720"></p>
+<p align="center"><img src="assets/trd-cover.png" alt="Truck Repair Directory" width="720"></p>
 
 # Truck Repair Directory
 
