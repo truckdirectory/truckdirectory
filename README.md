@@ -6,6 +6,13 @@ Free directory of truck repair shops, mobile mechanics, tire service and heavy-d
 
 **Website:** [truckrepairdirectory.com](https://truckrepairdirectory.com/) · **Find service near a breakdown:** [search](https://truckrepairdirectory.com/) · **List your shop free:** [add your business](https://truckrepairdirectory.com/add-your-business/)
 
+## Try it in 30 seconds
+Add the MCP server to any client that takes a remote MCP URL (Cursor, ADK, Claude custom connector):
+```json
+{ "mcpServers": { "truck-repair-directory": { "url": "https://truckrepairdirectory.com/mcp" } } }
+```
+Then ask: "Find a mobile diesel mechanic near I-80 exit 173 in Wamsutter, WY." Tested curl, Python and Google ADK examples, plus the data spec (where each fact came from, rate ranges): [truck-repair-api-examples](https://github.com/truckdirectory/truck-repair-api-examples).
+
 ## Open data
 | Dataset | What it is | Get it |
 |---|---|---|
