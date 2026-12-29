@@ -11,7 +11,12 @@ Add the MCP server to any client that takes a remote MCP URL (Cursor, ADK, Claud
 ```json
 { "mcpServers": { "truck-repair-directory": { "url": "https://truckrepairdirectory.com/mcp" } } }
 ```
-Then ask: "Find a mobile diesel mechanic near I-80 exit 173 in Wamsutter, WY." Tested curl, Python and Google ADK examples, plus the data spec (where each fact came from, rate ranges): [truck-repair-api-examples](https://github.com/truckdirectory/truck-repair-api-examples).
+Then ask:
+1. "Find a mobile diesel mechanic near I-80 exit 173 in Wamsutter, WY."
+2. "My reefer is not cooling near Dallas, TX. Is that a roadside fix, and who is close?"
+3. "Look up fault code SPN 100 FMI 1." (fault codes: `https://findtrucksservice.com/mcp`)
+
+ Tested curl, Python and Google ADK examples, plus the data spec (where each fact came from, rate ranges): [truck-repair-api-examples](https://github.com/truckdirectory/truck-repair-api-examples).
 
 ## Open data
 | Dataset | What it is | Get it |
@@ -24,7 +29,9 @@ All data is CC BY 4.0. Please cite and link to [truckrepairdirectory.com](https:
 ## Tools
 - **Breakdown Guide app** (find truck service + fault code lookup): [Hugging Face Space](https://huggingface.co/spaces/TruckRepairDirectory/breakdown-guide) · [source](https://github.com/truckdirectory/breakdown-guide-app)
 - **Free JSON API** (closest repair, tire, towing, reefer service for any point; no key, attribution link required): [docs](https://truckrepairdirectory.com/developers/) · [examples](https://github.com/truckdirectory/truck-repair-api-examples)
-- **MCP server for AI assistants** (Claude, ChatGPT and other MCP clients): `https://truckrepairdirectory.com/mcp`
+- **MCP server for AI assistants** (Claude, ChatGPT, Cursor, Google ADK): `https://truckrepairdirectory.com/mcp` · 6 read-only tools · official MCP Registry: `com.truckrepairdirectory/truck-repair-directory` · [Glama](https://glama.ai/mcp/connectors/com.truckrepairdirectory/truck-repair-directory)
+- **Developer docs + OpenAPI 3.1:** [developers page](https://truckrepairdirectory.com/developers/) · [openapi.json](https://truckrepairdirectory.com/api/v1/openapi.json)
+- **Open spec + benchmark:** [data provenance and rate-range spec](https://github.com/truckdirectory/truck-repair-api-examples/tree/main/spec) · [I-80 corridor test](https://github.com/truckdirectory/truck-repair-api-examples/tree/main/benchmarks)
 - **Embeddable truck repair finder** for any website: [tools](https://truckrepairdirectory.com/tools/)
 
 ## Related sites
