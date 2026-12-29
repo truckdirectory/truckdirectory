@@ -16,7 +16,7 @@ Then ask:
 2. "My reefer is not cooling near Dallas, TX. Is that a roadside fix, and who is close?"
 3. "Look up fault code SPN 100 FMI 1." (fault codes: `https://findtrucksservice.com/mcp`)
 
- Tested curl, Python and Google ADK examples, plus the data spec (where each fact came from, rate ranges): [truck-repair-api-examples](https://github.com/truckdirectory/truck-repair-api-examples).
+ Tested curl, Python and Google ADK examples, plus the data spec (where each fact came from, how rates are published): [truck-repair-api-examples](https://github.com/truckdirectory/truck-repair-api-examples).
 
 ## Open data
 | Dataset | What it is | Get it |
@@ -31,7 +31,7 @@ All data is CC BY 4.0. Please cite and link to [truckrepairdirectory.com](https:
 - **Free JSON API** (closest repair, tire, towing, reefer service for any point; no key, attribution link required): [docs](https://truckrepairdirectory.com/developers/) · [examples](https://github.com/truckdirectory/truck-repair-api-examples)
 - **MCP server for AI assistants** (Claude, ChatGPT, Cursor, Google ADK): `https://truckrepairdirectory.com/mcp` · 6 read-only tools · official MCP Registry: `com.truckrepairdirectory/truck-repair-directory` · [Glama](https://glama.ai/mcp/connectors/com.truckrepairdirectory/truck-repair-directory)
 - **Developer docs + OpenAPI 3.1:** [developers page](https://truckrepairdirectory.com/developers/) · [openapi.json](https://truckrepairdirectory.com/api/v1/openapi.json)
-- **Open spec + benchmark:** [data provenance and rate-range spec](https://github.com/truckdirectory/truck-repair-api-examples/tree/main/spec) · [I-80 corridor test](https://github.com/truckdirectory/truck-repair-api-examples/tree/main/benchmarks)
+- **Open spec + benchmark:** [data provenance and rate spec](https://github.com/truckdirectory/truck-repair-api-examples/tree/main/spec) · [I-80 corridor test](https://github.com/truckdirectory/truck-repair-api-examples/tree/main/benchmarks)
 - **Embeddable truck repair finder** for any website: [tools](https://truckrepairdirectory.com/tools/)
 
 ## Related sites
